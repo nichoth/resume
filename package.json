@@ -5,7 +5,7 @@
   "version": "0.0.0",
   "main": "./build.js",
   "scripts": {
-    "build-css": "postcss src/style.css --use cssnano postcss-nesting",
+    "build-css": "lightningcss --minify --targets \">= 0.25%\" src/style.css",
     "build": "mkdir -p ./public && rm -rf ./public/* && npm run --silent build-css | node build.js > ./public/index.html",
     "lint": "stylelint src/*.css",
     "start": "vite"
@@ -17,14 +17,10 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "browserslist": "^4.29.6",
-    "cssnano": "^7.0.6",
     "hyperstream": "^1.2.2",
     "lightningcss": "^1.33.0",
     "lightningcss-cli": "^1.33.0",
     "marked": "^14.1.2",
-    "postcss": "^8.4.47",
-    "postcss-cli": "^11.0.0",
-    "postcss-nesting": "^13.0.0",
     "typescript": "^7.0.2",
     "vite": "^8.4.1"
   },

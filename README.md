@@ -11,7 +11,7 @@ npm run build
 ## some tools
 
 * [stylelint](https://stylelint.io/)
-* [postcss](https://postcss.org/)
+* [lightningcss](https://lightningcss.dev/)
 * [marked](https://github.com/markedjs/marked)
 * [hyperstream](https://www.npmjs.com/package/hyperstream)
 
