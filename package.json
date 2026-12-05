@@ -8,20 +8,25 @@
     "build-css": "postcss src/style.css --use cssnano postcss-nesting",
     "build": "mkdir -p ./public && rm -rf ./public/* && npm run --silent build-css | node build.js > ./public/index.html",
     "lint": "stylelint src/*.css",
-    "start": "npm run build && ecstatic ./public"
+    "start": "vite"
   },
   "dependencies": {
     "stylelint": "^16.9.0",
     "stylelint-config-standard": "^36.0.1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
+    "browserslist": "^4.29.6",
     "cssnano": "^7.0.6",
-    "ecstatic": "^4.1.4",
     "hyperstream": "^1.2.2",
+    "lightningcss": "^1.33.0",
+    "lightningcss-cli": "^1.33.0",
     "marked": "^14.1.2",
     "postcss": "^8.4.47",
     "postcss-cli": "^11.0.0",
-    "postcss-nesting": "^13.0.0"
+    "postcss-nesting": "^13.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   },
   "repository": {
     "type": "git",
@@ -32,5 +37,9 @@
   "bugs": {
     "url": "https://github.com/nichoth/resume/issues"
   },
-  "homepage": "https://github.com/nichoth/resume"
+  "homepage": "https://github.com/nichoth/resume",
+  "allowScripts": {
+    "fsevents@2.3.3": true,
+    "lightningcss-cli@1.33.0": true
+  }
 }

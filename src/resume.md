@@ -1,10 +1,11 @@
 # Nick Thomas
-Web Developer
+Senior Front-End Engineer
 
 <p class="intro">
-    Frontend engineer with 10+ years of experience building scalable, secure,
-    and performant web applications. Specialized in TypeScript, component
-    architecture, automated testing, and user-centered UI.
+    Front-end engineer with 10+ years of experience building web
+    applications in JavaScript and TypeScript. I work across React, Preact,
+    and web components, with a focus on accessible UI, automated testing,
+    and browser cryptography.
 </p>
 
 <div class="col-left">
@@ -17,27 +18,28 @@ Web Developer
 * 360-325-`****`
 
 ## Skills
-I focus on web programming with Javascript &mdash; browser
-applications and scalable Node JS services.
 
 ### Languages
-* Javascript
-* Typescript
-* CSS
+* TypeScript
+* JavaScript
 * HTML
+* CSS
 
-### Tools
+### Front End
+* React
+* Preact
+* Web Components
+* Accessibility (WCAG 2.1 AA)
+* Web Cryptography
+
+### Back End & Tools
+* Node.js
+* Cloudflare Workers
+* Vite
+* Automated Testing
 * git
 * npm
 * bash
-
-### Specialties
-* Front-end Development
-* SPA (React) Architecture
-* Node.js
-* Automated Testing
-* Web Components
-* Web Cryptography
 
 ## Education
 The Evergreen State College
@@ -47,142 +49,199 @@ BS Computer Science
 
 <div class="col-right">
 
+## Products
+
+### rebase.blog
+* [rebase.blog](https://rebase.blog/) &bull; Founder, developer
+
+<ul class="description">
+    <li>
+        Designed, built, and launched a long-form publishing service
+        for the AT Protocol, with free and paid subscription plans.
+    </li>
+    <li>
+        Authors publish Markdown with <code>git push</code> or from
+        the browser. Each post becomes a blog page, an email
+        newsletter, an RSS entry, and a Bluesky post, and is stored on
+        the writer's own Personal Data Server.
+    </li>
+</ul>
+
+### vanishing.page
+* [vanishing.page](https://vanishing.page/) &bull; Founder, developer
+
+<ul class="description">
+    <li>
+        Designed, built, and launched an end-to-end encrypted
+        messaging app in Preact, where messages and files have a
+        limited lifespan and are encrypted in the browser.
+    </li>
+    <li>
+        Published its cryptography as open-source TypeScript
+        libraries on the Web Crypto API, including
+        <a href="https://github.com/vanishing-page/webcrypto-mls">webcrypto-mls</a>,
+        a browser port of the Messaging Layer Security protocol
+        (RFC 9420), plus HPKE, AES, and stream encryption modules.
+    </li>
+</ul>
+
+### rsss.space
+* [rsss.space](https://rsss.space/) &bull; Founder, developer
+
+<ul class="description">
+    <li>
+        Built and launched an RSS reader as an installable
+        progressive web app.
+    </li>
+</ul>
+
 ## Experience
 
-### Web Developer
-* Freelance &bull; [github.com/substrate-system](https://github.com/substrate-system)
+### Open-Source Developer
+* Independent &bull; [github.com/substrate-system](https://github.com/substrate-system)
 * Jan 2023 &ndash; present
 
 <ul class="description">
     <li>
-        Creating and maintaining 100+ open-source front-end modules
-        (web components, browser cryptography libraries, testing tools).
+        Publish and maintain 400+ open-source npm packages, mostly
+        TypeScript, built with Preact, Vite, and Cloudflare Workers.
     </li>
     <li>
-        Built a secure in-browser key management library, enabling
-        end-to-end encryption in client-side applications.
+        Wrote <a href="https://github.com/substrate-system/keys">keys</a>,
+        a library that creates and stores asymmetric keys in the
+        browser with the Web Crypto API, giving client-side
+        applications end-to-end encryption.
+    </li>
+    <li>
+        Maintain
+        <a href="https://www.npmjs.com/package/@substrate-system/tapzero">tapzero</a>,
+        a zero-dependency test framework
+    </li>
+    <li>
+        Wrote
+        <a href="https://github.com/substrate-system/web-component">web-component</a>,
+        a base library for web components, and
+        <a href="https://github.com/substrate-system/microtags">microtags</a>,
+        a helper for hydrated, reactive web components.
+    </li>
+    <li>
+        Contributed code to other open-source projects, including
+        encryption key handling in the
+        <a href="https://github.com/logux/client/pull/105">Logux client</a>
+        and capability tests for the
+        <a href="https://github.com/ucan-wg/ts-ucan/pull/58">UCAN TypeScript library</a>.
     </li>
 </ul>
 
 ### Front-End Engineer
 * Socket Supply Company
-* July 2022 &ndash; Jan 2023
+* Jul 2022 &ndash; Jan 2023
 
-Socket Supply Company was building a new runtime for Javascript, enabling
-peer-to-peer, cloudless communication.
+Socket Supply Company was building a JavaScript runtime for
+peer-to-peer applications that run without servers.
 
 <ul class="description">
     <li>
-        Implemented automated test suites across 3 production apps
-        built on Socket Supply's new JS runtime.
+        Wrote the automated test suites for 3 production apps built on
+        the runtime.
     </li>
     <li>
-        Collaborated with core runtime developers to debug and stabilize
-        early-stage features.
+        Worked with the core runtime developers to reproduce, debug,
+        and fix defects in early-stage features.
     </li>
 </ul>
 
-### Lead Javascript Developer
+### Lead JavaScript Developer
 * Planetary
-* November 2021 &ndash; Feb 2022
+* Nov 2021 &ndash; Feb 2022
 
-Planetary was developing a new social media application built on top of
-the Secure Scuttlebutt ecosystem.
+Planetary was developing a social media application on the Secure
+Scuttlebutt protocol.
 
 <ul class="description">
     <li>
-        Designed and implemented a scalable, accessible architecture
-        for Planetary's new social media platform.
+        Led front-end development: designed and built the client-side
+        architecture for the web application.
     </li>
     <li>
-        Introduced design system components that improved UX consistency
-        across the app.
+        Built a set of shared design system components used across
+        the app.
     </li>
     <li>
-        Ensured WCAG 2.1 AA compliance, broadening accessibility.
+        Brought the app to WCAG 2.1 AA compliance.
     </li>
 </ul>
 
-### Javascript Developer, contract
+### JavaScript Developer
 * Fission
-* October 2021 | Contract position
+* Oct 2021 &bull; 4-week contract
 
-Fission was creating backend infrastructure based on IPFS, embracing
-end-to-end encryption, user-owned data, and local-first architecture.
+Fission was building backend infrastructure on IPFS, with end-to-end
+encryption, user-owned data, and local-first architecture.
 
 <ul class="description">
     <li>
-        Developed a blog application with Fission's backend, showcasing
-        end-to-end encryption and decentralized permissions.
-    </li>
-    <li>
-        Delivered a production-ready MVP within a 4-week contract period.
+        Designed and shipped a blog application on Fission's backend
+        that demonstrated end-to-end encryption and decentralized
+        permissions, delivered within the 4-week contract.
     </li>
 </ul>
 
-### Javascript Developer
+### JavaScript Developer
 * Invintus Media
-* June 2016 &ndash; Feb 2019
+* Jun 2016 &ndash; Feb 2019
 
-Invintus Media is a small team focused on publishing video content
-from several state legislatures. I worked on the client-side JS application,
-a React-based CMS for video content.
+Invintus Media publishes live and on-demand video for several state
+legislatures. I worked on the client-side application, a React-based
+CMS for video content.
 
 <ul class="description">
     <li>
-        Improved user dashboards for managing live and on-demand streaming
-        events; simplified complex admin workflows and reduced client support
-        overhead.
-    </li>
-    <li>
-        Maintained frontend architecture for government and civic streaming
+        Built and maintained the React front end for streaming
         platforms serving thousands of daily viewers.
     </li>
     <li>
-        Collaborated with backend engineers on secure media delivery and
-        player integrations.
+        Improved the dashboards that staff use to manage live and
+        on-demand events, simplifying admin workflows and reducing
+        client support requests.
+    </li>
+    <li>
+        Worked with backend engineers on secure media delivery and
+        video player integrations.
     </li>
 </ul>
 
-### Front-End Developer, contract
+### Front-End Developer
 * Fresh Consulting
-* Aug 2015 &ndash; Oct 2015
+* Aug 2015 &ndash; Oct 2015 &bull; Contract
 
 <ul class="description">
     <li>
-        Developed a Node JS backend for a new hardware device
-        that audits local network security.
-    </li>
-    <li>
-        Delivered multiple client websites.
+        Built a Node.js backend for a hardware device that audits
+        local network security, and delivered several client websites.
     </li>
 </ul>
 
 ### Web Developer
 * SlowClouds
-* March 2014 &ndash; Sept 2014
+* Mar 2014 &ndash; Sep 2014
 
 <ul class="description">
     <li>
-        Collaborated with the founder/designer to build
-        the front-end for various local businesses' websites.
-    </li>
-    <li>
-        Wrote PHP for the Wordpress backend that the agency used.
+        Built front ends and WordPress (PHP) backends for local
+        business websites, working directly with the agency's
+        founder and designer.
     </li>
 </ul>
 
 ### Web Programming Intern
 * The Evergreen State College
-* June 2013 &ndash; March 2014
+* Jun 2013 &ndash; Mar 2014
 
 <ul class="description">
     <li>
-        Implemented a new registration system feature in PHP + SQL.
-    </li>
-    <li>
-        Worked closely with staff developers to improve stability
-        of essential web services.
+        Implemented a new feature for the college's registration
+        system in PHP and SQL.
     </li>
 </ul>
 

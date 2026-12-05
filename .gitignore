@@ -12,3 +12,5 @@ cover-letter.txt
 *letter*
 .local
 local
+.agents
+.claude
