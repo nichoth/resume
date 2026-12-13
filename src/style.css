@@ -14,7 +14,8 @@ p.intro {
 body {
     color: black;
     font-family: sans-serif;
-    max-width: 50rem;
+    width: 51rem;
+    max-width: 90vw;
     margin: 4em auto;
     margin-bottom: 6rem;
     display: flex;
@@ -121,9 +122,9 @@ h1 {
 }
 
 .col-right {
-    width: 70%;
+    width: 72%;
 
-    &>p {
+    & p {
         line-height: 1.3;
         font-size: 0.9rem;
         font-weight: 400;
@@ -139,10 +140,11 @@ h1 {
         & li {
             list-style: initial;
             line-height: 1.4;
+            text-wrap: pretty;
         }
     }
 
-    &>ul:not(.description) {
+    & ul:not(.description) {
         margin: 0;
         font-weight: 100;
         font-size: 0.9rem;
@@ -152,6 +154,10 @@ h1 {
             font-weight: normal;
         }
     }
+}
+
+.print-only {
+    display: none;
 }
 
 @media screen and (max-width: 690px) {
@@ -171,7 +177,63 @@ h1 {
 }
 
 @media print {
+    @page {
+        size: letter;
+        margin: 0.5in 0.75in;
+    }
+
+    html {
+        font-size: 10pt;
+    }
+
+    body {
+        margin: 0;
+        max-width: none;
+        padding: 0;
+        row-gap: 0.5rem;
+    }
+
+    h1 {
+        margin-top: 0;
+    }
+
+    .print-hide {
+        display: none;
+    }
+
+    .print-only {
+        display: block;
+    }
+
+    h2 {
+        margin-top: 1.2em;
+        margin-bottom: 0;
+    }
+
     h2:first-child {
         margin-top: 1em;
+    }
+
+    h3 {
+        margin-top: 0.6rem;
+    }
+
+    p {
+        margin-bottom: 0.5em;
+    }
+
+    ul {
+        margin-bottom: 0.5em;
+    }
+
+    .col-right ul.description {
+        margin-top: 0.2rem;
+    }
+
+    /* a trailing margin can push a blank second page */
+    .col-left, .col-right {
+        & > :last-child {
+            margin-bottom: 0;
+        }
     }
 }
