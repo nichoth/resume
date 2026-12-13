@@ -188,6 +188,11 @@ h1 {
         margin: 0;
         max-width: none;
         padding: 0;
+        row-gap: 0.5rem;
+    }
+
+    h1 {
+        margin-top: 0;
     }
 
     .print-hide {
