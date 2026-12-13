@@ -2,7 +2,6 @@
 Senior Front-End Engineer
 
 <p class="print-only">
-    Full resume:
     <a href="https://nichoth.github.io/resume/">nichoth.github.io/resume</a>
 </p>
 
