@@ -177,7 +177,7 @@ h1 {
 @media print {
     @page {
         size: letter;
-        margin: 0.5in;
+        margin: 0.5in 0.75in;
     }
 
     html {
@@ -226,5 +226,12 @@ h1 {
 
     .col-right ul.description {
         margin-top: 0.2rem;
+    }
+
+    /* a trailing margin can push a blank second page */
+    .col-left, .col-right {
+        & > :last-child {
+            margin-bottom: 0;
+        }
     }
 }
