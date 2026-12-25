@@ -91,16 +91,6 @@ BS Computer Science
 
 <div class="print-hide">
 
-### rsss.space
-* [rsss.space](https://rsss.space/) &bull; Founder, developer
-
-<ul class="description">
-    <li>
-        Built and launched an RSS reader as an installable
-        progressive web app.
-    </li>
-</ul>
-
 </div>
 
 ## Experience
